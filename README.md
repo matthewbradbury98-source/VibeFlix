@@ -4,7 +4,11 @@
 
 I’d lost track of which films and shows were coming out, let alone where to watch them. Every time I found something I wanted to see, it seemed to be behind another paywall. And even on some of the services I was already paying for, I still had to sit through ads.
 
-So I built **VibeFlix**, an all-in-one Roku app for films, series, live TV and sport. I can browse new releases, save what catches my eye and watch it all from one place.
+I tried streaming from my laptop to my Roku using AirPlay. The controls were slow to respond and live streams kept glitching. Free streaming sites were full of ads, and I was juggling browser windows on my laptop just to watch TV.
+
+So I built **VibeFlix**, an all-in-one Roku app for films, series, live TV and sport.
+
+Now I can leave my laptop shut. I browse new releases, save shows to my Watchlist and switch to live sport with my Roku remote. When I press play, VibeFlix finds a server for me. **The longest I’ve had to wait for it to find one is about 10 seconds.**
 
 **VibeFlix adds no ads and requires no subscription.**
 
