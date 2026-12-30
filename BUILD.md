@@ -76,7 +76,7 @@ The TV guide and sports guide share the same layout. Up and Down move between ch
 
 ## Gallery credits
 
-The walkthroughs use the app’s logo, icons and screen layouts with fictional catalogue artwork. The small button cues explain the remote input. The screenshots of Live TV and Settings came from the device. Programme artwork and channel marks in the interface belong to their respective owners.
+The Movies, TV Shows, Live TV and Live Sports images show the Roku interface and the listings at capture time. The Home image omits the greeting, saved status and playback position. The profile and version line in Settings is hidden. Search, Watchlist and Continue Watching demonstrate the interface with artwork from the captured rows, a sample nine-title list and illustrative playback progress.
 
-The sports guide uses three photographs from the original project assets on Unsplash — [football stadium](https://unsplash.com/photos/soccer-match-in-illuminated-stadium-t_FxGsyebD8), [cricket ball](https://unsplash.com/photos/a-close-up-of-a-cricket-ball-on-some-grass-KJGxUPBtFss) and [tennis ball](https://unsplash.com/photos/a-close-up-of-a-tennis-ball-on-a-court-yOgEn5ruLjU).
+The clips add highlights and remote cues to demonstrate the interface. The intro follows the timing of the 10.13.2 animation. Programme artwork and channel marks belong to their respective owners. The original sports guide includes a [cricket photograph from Unsplash](https://unsplash.com/photos/a-close-up-of-a-cricket-ball-on-some-grass-KJGxUPBtFss).
 
