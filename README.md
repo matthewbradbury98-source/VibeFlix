@@ -1,8 +1,12 @@
 # VibeFlix
 
-**Films, series, live TV and sport in one free Roku player.**
+**How many streaming subscriptions do you need just to keep up with what’s new?**
 
-Pause *Dune* for kick-off. Watch the match live. At full-time, pick up the film exactly where you left off. All in one app, with your Roku remote.
+I’d lost track of which films and shows were coming out, let alone where to watch them. Every time I found something I wanted to see, it seemed to be behind another paywall. And even on some of the services I was already paying for, I still had to sit through ads.
+
+So I built **VibeFlix**, an all-in-one Roku app for films, series, live TV and sport. I can browse new releases, save what catches my eye and watch it all from one place.
+
+**VibeFlix adds no ads and requires no subscription.**
 
 [![VibeFlix opens on Tonight’s picks, with Spider-Man, The Rings of Power and Harry Potter](opening.webp)](clips/home.mp4?raw=true)
 
@@ -43,6 +47,6 @@ At the final whistle, open **Continue Watching**, select *Dune* and press **Resu
 
 The tour uses Roku screenshots, recreated navigation and sample viewing data. Channel listings reflect the time of capture.
 
-**Availability** · VibeFlix is a private Roku build. This public gallery includes the tour and screenshots only. The player is free to use. Some programmes require a provider subscription.
+**Availability** · VibeFlix is a private Roku build. This public gallery includes the tour and screenshots only. Individual providers may still require a subscription or include ads in their streams.
 
 [Explore the build notes](BUILD.md)
