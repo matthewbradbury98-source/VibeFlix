@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>VibeFlix · The Roku tour</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1540px;padding:0 clamp(18px,4vw,72px);color:#f8f7ff;background:radial-gradient(ellipse at 12% 0%,#211636 0,transparent 46%),#08080f;font:16px/1.52 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;min-height:100vh}
+header,aside button,section header,footer,.copy{display:flex;align-items:center}header,footer{justify-content:space-between;gap:20px}header{padding:25px 0 22px;border-bottom:1px solid #ffffff1c}header img{width:174px;display:block}button,a{cursor:pointer;color:inherit;font:inherit}button{background:none;border:0}a{text-underline-offset:4px;text-decoration-color:#9377c8}button:focus-visible,a:focus-visible,video:focus-visible{outline:3px solid #c3a5ff;outline-offset:3px}
+#all{border-radius:30px;padding:11px 21px;font-size:15px;font-weight:650;background:#e4dcff;color:#1c1234;white-space:nowrap}#all:hover{background:#fff}
+main{margin-top:32px;display:grid;grid-template-columns:clamp(232px,20vw,300px) minmax(0,1fr);gap:clamp(18px,3vw,64px)}
+aside h2,small{font-weight:600;letter-spacing:2px;font-size:11px;text-transform:uppercase;color:#c6b7df}aside h2{margin:0 0 20px 12px}
+aside button{font-weight:530;padding:13px 15px;gap:16px;width:100%;border-radius:10px;color:#cecadb;white-space:nowrap;text-align:left;line-height:1.3;margin-bottom:3px}
+aside button span{color:#888599;font-size:12px;letter-spacing:1px;font-variant-numeric:tabular-nums}aside button:hover{background:#211e31}aside button[aria-current=true]{background:linear-gradient(106deg,#703cce,#4a2991);color:#fff}aside button[aria-current=true] span{color:#e7dfff}
+section{min-width:0}video{background:#080710;display:block;width:100%;aspect-ratio:16/9;object-fit:contain;border-radius:14px;box-shadow:0 0 0 1px #ffffff1f,0 25px 70px #0005}
+.copy{justify-content:space-between;gap:18px;margin:20px 0}h1{font-size:clamp(24px,2.5vw,39px);line-height:1.18;letter-spacing:-.035em;margin:5px 0 6px}p{margin:0;color:#c2bed1}.links{display:grid;gap:6px;text-align:right;color:#d7c9ff;font-size:14px;white-space:nowrap}
+footer{font-size:13px;color:#aca8bf;border-top:1px solid #ffffff1c;margin:18px 0 0;padding:20px 0 32px;align-items:flex-start}footer p{max-width:880px;color:inherit}footer span{white-space:nowrap}
+@media(max-width:880px){main{display:flex;flex-direction:column;gap:13px;margin-top:15px}#tabs{display:flex;gap:5px;overflow:auto;padding:6px 3px}aside h2{display:none}aside button{width:auto;gap:8px;flex:none;font-size:14px;margin:0}header{padding:16px 0}header img{width:129px}#all{font-size:13px;padding:10px 15px}footer,.copy{flex-direction:column;align-items:flex-start;gap:12px}.links{display:flex;gap:22px}video{border-radius:8px}}
+</style></head>
+<body>
+<header><img src="wordmark.png" alt="VibeFlix"><button id="all">▶︎　Play all · 1:30</button></header>
+<main>
+<aside><h2>The Roku tour</h2><nav id="tabs" aria-label="Choose a section"></nav></aside>
+<section><video controls playsinline muted preload="metadata" poster="screens/home.jpg" aria-label="VibeFlix demonstration"></video>
+<div class="copy"><div aria-live="polite"><small id="pos"></small><h1 id="name"></h1><p id="info"></p></div>
+<div class="links"><a id="still" target="_blank" rel="noopener">View still</a><a id="get" download>Save clip</a></div></div>
+</section>
+</main>
+<footer><p>The silent demos recreate the interface with sample titles, schedules and remote cues. Live TV and Settings stills were captured on a Roku. The other stills come from the demos.</p><span>VibeFlix · 10.13.2</span></footer>
+<script>
+const items=[["home","Home","Watch the VibeFlix opening, then move through Trending Now."],["search","Search","Type two letters with the remote to narrow the results to one film."],["movies","Movies","Browse new releases and save a film for later."],["tv-shows","TV Shows","Move through a row of series and see the synopsis change with each selection."],["watchlist","Watchlist","Jump to page two, then press Left to return to the eighth title on page one."],["continue-watching","Continue Watching","Check how much time is left and choose Resume."],["live-tv","Live TV","Go from the markets to documentaries and add Discovery to Favourites."],["live-sports","Live Sports","Browse football, Formula 1, cricket and tennis in the UK channel guide."],["settings","Settings","Find opening volume, Home screen options and Watchlist backups."]]
+const $=id=>document.getElementById(id),video=document.querySelector('video')
+let at=0,all=false
+const buttons=items.map(([slug,title],i)=>{
+ const el=document.createElement('button')
+ const num=document.createElement('span')
+ num.textContent=String(i+1).padStart(2,'0')
+ el.append(num,title)
+ el.onclick=()=>select(i,true,false)
+ $('tabs').append(el)
+ return el
+})
+function select(i,play,sequence){
+ at=i
+ all=sequence
+ const [slug,title,description]=items[i]
+ buttons.forEach((b,k)=>b.setAttribute('aria-current',String(k===i)))
+ if($('tabs').scrollWidth>$('tabs').clientWidth)$('tabs').scrollLeft=buttons[i].offsetLeft-buttons[0].offsetLeft
+ $('pos').textContent='0'+(i+1)+' / 09　·　10 seconds'
+ $('name').textContent=title
+ $('info').textContent=description
+ $('still').href=video.poster='screens/'+slug+'.jpg'
+ $('get').href=video.src='clips/'+slug+'.mp4'
+ $('get').download='VibeFlix-'+slug+'.mp4'
+ video.setAttribute('aria-label',title+'. '+description)
+ $('all').textContent=sequence?'Stop tour':'▶︎　Play all · 1:30'
+ if(play)video.play().catch(()=>{})
+}
+video.onended=()=>{
+ if(all&&at<items.length-1)select(at+1,true,true)
+ else{all=false;$('all').textContent='▶︎　Play all · 1:30'}
+}
+$('all').onclick=()=>{
+ if(all){all=false;video.pause();$('all').textContent='▶︎　Play all · 1:30'}
+ else select(0,true,true)
+}
+select(0,false,false)
+</script>
+</body></html>
