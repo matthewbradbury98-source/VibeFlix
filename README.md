@@ -1,56 +1,55 @@
-# VibeFlix
+# VibeFlix for Roku
 
-**How many streaming subscriptions do you need just to keep up with what’s new?**
+**Movies, TV shows, live sport and live TV. One watchlist. One remote.**
 
-I’d lost track of which films and shows were coming out, let alone where to watch them. Every time I found something I wanted to see, it seemed to be behind another paywall. And even on some of the services I was already paying for, I still had to sit through ads.
+I was paying for several streaming services, still sitting through ads and losing track of which app had the show I wanted. AirPlay meant keeping my laptop open, juggling browser windows and hoping the live stream wouldn’t freeze halfway through a match.
 
-I tried streaming from my laptop to my Roku using AirPlay. The controls were slow to respond and live streams kept glitching. Free streaming sites were full of ads, and I was juggling browser windows on my laptop just to watch TV.
+So I built **VibeFlix**. Now I can leave the laptop shut.
 
-So I built **VibeFlix**, an all-in-one Roku app for films, series, live TV and sport.
+[![VibeFlix Home with tonight’s picks](screens/home.jpg)](clips/home.mp4?raw=true)
 
-Now I can leave my laptop shut. I browse new releases, save shows to my Watchlist and switch to live sport with my Roku remote. When I press play, VibeFlix finds a server for me. **The longest I’ve had to wait for it to find one is about 10 seconds.**
+[Watch the opening](opening.webp) · [Home demo](clips/home.mp4?raw=true) · [Take the 90-second tour](#take-the-90-second-tour)
 
-**VibeFlix adds no ads and requires no subscription.**
+**VibeFlix adds no ads and charges no subscription.** Individual providers may require a subscription or include ads in their streams.
 
-[![VibeFlix opens on Tonight’s picks, with Spider-Man, The Rings of Power and Harry Potter](opening.webp)](clips/home.mp4?raw=true)
+## Find something to watch without opening 17 apps
 
-[Home clip · 10s](clips/home.mp4?raw=true) · [Home screenshot](screens/home.jpg) · [Full tour · 90s](#take-the-90-second-tour)
+Browse everything together or narrow Movies and TV Shows to one of **17 services**, including Netflix, Prime Video, Disney+, BBC iPlayer and Crave. Save a film and a series from different services to the same Watchlist.
 
-## Find tonight’s film
+Already have a title in mind? Start typing and the results appear alongside the keyboard.
 
-Type just two letters to find *Dune*, or browse new releases and watch a trailer before you decide. If you spot a series you’d like to try, add it to your **Watchlist** for later.
+[![Search results beside the Roku keyboard, including Dune](screens/tour-search.jpg)](clips/search.mp4?raw=true)
 
-| Search | Movies | TV Shows |
-| :--- | :--- | :--- |
-| [![Searching for Dune with the on-screen keyboard](screens/search.jpg)](screens/search.jpg) | [![The Further Mis-Adventures of Cliff Booth, Ray Gunn and Dune](screens/movies.jpg)](screens/movies.jpg) | [![It’s Florida, Man, Harry Potter and My Favorite Murder in the HBO Max row](screens/tv-shows.jpg)](screens/tv-shows.jpg) |
-| [Search clip · 10s](clips/search.mp4?raw=true) | [Movies clip · 10s](clips/movies.mp4?raw=true) | [TV Shows clip · 10s](clips/tv-shows.mp4?raw=true) |
+| [Browse films](clips/movies.mp4?raw=true) | [Explore series](clips/tv-shows.mp4?raw=true) |
+| --- | --- |
+| ![Movies with trailers and Watchlist controls](screens/movies.jpg) | ![New episodes in the HBO Max row](screens/tv-shows.jpg) |
 
-## Switch to the match
+**Press Play and VibeFlix finds a server automatically.** In my own use, the longest I’ve waited for it to find one is about 10 seconds.
 
-Open **Live Sports** to see what’s on now and what’s coming up across 17 UK channels, including Sky Sports, TNT Sports and Premier Sports. Following two games at once? Press **Replay** to jump back to the previous channel.
+## Follow two matches with one button
 
-The **Live TV** guide brings news, entertainment and documentaries together, from BBC One and ITV1 to Discovery Channel and Bloomberg TV.
+Check what’s live and what’s up next. Switch to a second game, then press **Replay** to jump back to the previous channel. Save your favourites to skip scrolling through the full guide.
 
-| Live TV | Live Sports |
-| :--- | :--- |
-| [![BBC One, Casablanca on BBC Two and This Morning on ITV1](screens/live-tv.jpg)](screens/live-tv.jpg) | [![Live Test Cricket on Sky Sports Main Event with the World Darts Championship up next](screens/live-sports.jpg)](screens/live-sports.jpg) |
-| [Live TV clip · 10s](clips/live-tv.mp4?raw=true) | [Live Sports clip · 10s](clips/live-sports.mp4?raw=true) |
+| [Live Sports](clips/live-sports.mp4?raw=true) | [Live TV](clips/live-tv.mp4?raw=true) |
+| --- | --- |
+| ![Sky Sports Main Event showing live cricket and upcoming darts](screens/live-sports.jpg) | ![BBC and ITV listings in the live guide](screens/live-tv.jpg) |
 
-## Get straight back to the film
+In a UK test on a Roku Streaming Stick+, **88 of 89 channels played on the first pass** and the last played on retry. Channel availability varies by region and over time.
 
-At the final whistle, open **Continue Watching**, select *Dune* and press **Resume**. VibeFlix remembers your place in the film. For a series, it remembers both the episode and where you stopped.
+## Pick up where you left off
 
-| Continue Watching | Watchlist | Settings |
-| :--- | :--- | :--- |
-| [![Resume a film or episode at a saved position](screens/continue-watching.jpg)](screens/continue-watching.jpg) | [![Eight saved films and series on the first Watchlist page](screens/watchlist.jpg)](screens/watchlist.jpg) | [![Playback preferences and the Watchlist settings category](screens/settings.jpg)](screens/settings.jpg) |
-| [Continue Watching clip · 10s](clips/continue-watching.mp4?raw=true) | [Watchlist clip · 10s](clips/watchlist.mp4?raw=true) | [Settings clip · 10s](clips/settings.mp4?raw=true) |
+When the match ends, **Continue Watching** takes you back to the right episode and the moment you stopped. Your **Watchlist** keeps the things you haven’t started yet in easy reach.
+
+[![Continue Watching with a saved position and Resume selected](screens/tour-continue-watching.jpg)](clips/continue-watching.mp4?raw=true)
+
+| [Watchlist](clips/watchlist.mp4?raw=true) | [Look and sound](clips/settings.mp4?raw=true) |
+| --- | --- |
+| ![Saved films and series across two pages](screens/watchlist.jpg) | ![Settings for focus colour, poster size and muted previews](screens/tour-settings.jpg) |
 
 ## Take the 90-second tour
 
-[Download the interactive gallery](https://github.com/matthewbradbury98-source/VibeFlix/archive/refs/heads/main.zip), unzip it and open `index.html`. Select **Play all** for the full tour or explore any of the nine sections at your own pace.
+[Download the interactive gallery](https://github.com/matthewbradbury98-source/VibeFlix/archive/refs/heads/main.zip), unzip it and open `index.html`. Choose **Play all** or jump straight to any of the nine demos.
 
-The tour uses Roku screenshots, recreated navigation and sample viewing data. Channel listings reflect the time of capture.
-
-**Availability** · VibeFlix is a private Roku build. This public gallery includes the tour and screenshots only. Individual providers may still require a subscription or include ads in their streams.
+VibeFlix is a private Roku build. The download contains the public showcase only. The features and channel test above refer to 10.16.0. The 10.13.2 tour combines Roku screenshots, recreated navigation and sample viewing data. 
 
 [Explore the build notes](BUILD.md)
